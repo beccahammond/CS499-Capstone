@@ -1,0 +1,44 @@
+# Becca Hammond
+# CS499 Enhancement Three - Databases
+# 11/23/2026
+# Version 3.0
+# Version 1.0 (11/15/2026): Enhancement One, Software Design and Engineering
+#
+# Runs the test suite on every push and pull request. Most tests use
+# mongomock, so they need no database. Version 3.0 also starts a real
+# MongoDB server in a container, so the integration tests can check the
+# index, the validators and the user permissions. The root password only
+# exists inside this throwaway container.
+
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      mongodb:
+        image: mongo:8.0
+        env:
+          MONGO_INITDB_ROOT_USERNAME: ci_root
+          MONGO_INITDB_ROOT_PASSWORD: ci_only_password
+        ports:
+          - 27017:27017
+    env:
+      MONGO_TEST_URI: mongodb://ci_root:ci_only_password@localhost:27017/?authSource=admin
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run tests
+        run: python -m pytest -v
