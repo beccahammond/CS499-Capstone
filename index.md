@@ -15,7 +15,7 @@ This artifact will be enhanced in three categories:
 
 ## Contents (in progress)
 - Professional Self-Assessment
-- Code Review: https://youtu.be/AmxHldC_ilw?si=sV3qB2YkuS0ylhRx
+- [Code Review (video)](https://youtu.be/AmxHldC_ilw?si=sV3qB2YkuS0ylhRx)
 - [Enhancement One: Software Design and Engineering](enhancement-one.md)
 - [Enhancement Two: Algorithms and Data Structures](enhancement-two.md)
 - [Enhancement Three: Databases](enhancement-three.md)
