@@ -5,6 +5,7 @@
 - **Artifact:** Grazioso Salvare Animal Rescue Dashboard, Version 2.0
 - **Original course:** CS 340, Client/Server Development (October 2025)
 - **Enhanced code:** [CS499_Enhancement_Two_Becca_Hammond/enhanced](https://github.com/beccahammond/CS499-Capstone/tree/main/CS499_Enhancement_Two_Becca_Hammond/enhanced)
+- **Original code:** [CS499_Enhancement_Two_Becca_Hammond/original](https://github.com/beccahammond/CS499-Capstone/tree/main/CS499_Enhancement_Two_Becca_Hammond/original)
 - **Course outcomes:** 3 and 4
 
 ## The Artifact
@@ -31,6 +32,10 @@ Writing the scoring also turned up two problems in the original queries. The wat
 
 - **Outcome 3:** The ranking, paging and caching are built on algorithmic principles, with time and space complexity documented in the code, the README and this page. A benchmark compares the old and new approaches on the same data: choosing the top 10 from one million scores took 254 ms with a full sort and 15 ms with the heap. The design also manages trade-offs: the cache can be up to a minute stale, and keyset paging has to walk forward once to reach a page it hasn't seen.
 - **Outcome 4:** The work uses standard structures from the Python library (`heapq`, `Counter`, `OrderedDict`, `frozenset`) and 118 automated tests. The heap tests check results against a plain full sort on random data.
+
+## Feedback and Outcomes
+
+The instructor feedback on Milestone Three confirmed the ranking, caching and pagination approach and didn't request changes, so the code stayed as submitted. For the ePortfolio, I tightened the narrative for the web and added this summary of outcomes. This enhancement fully covers outcomes 3 and 4. Outcomes 1, 2 and 5 are covered by the other enhancements, the code review and the professional self-assessment.
 
 ## Reflection
 
