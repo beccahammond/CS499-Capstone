@@ -6,7 +6,7 @@
 - **Original course:** CS 340, Client/Server Development (October 2025)
 - **Original code:** [original](https://github.com/beccahammond/CS499-Capstone/tree/main/original)
 - **Enhanced code:** [enhancement-1-software-design](https://github.com/beccahammond/CS499-Capstone/tree/main/enhancement-1-software-design)
-- **Narrative (Word):** [CS 499 Enhancement 1 Narrative](narratives/CS%20499%20Enhancement%201%20Narrative%20Becca%20Hammond.docx)
+- **Narrative (Word):** [Becca Hammond CS 499 Module 3-2 Narrative 1](narratives/Becca%20Hammond%20CS%20499%20Module%203-2%20Narrative%201.docx)
 - **Course outcomes:** 1, 2, 4 and 5
 
 ## The Artifact
