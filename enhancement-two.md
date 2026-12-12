@@ -4,8 +4,9 @@
 
 - **Artifact:** Grazioso Salvare Animal Rescue Dashboard, Version 2.0
 - **Original course:** CS 340, Client/Server Development (October 2025)
-- **Enhanced code:** [CS499_Enhancement_Two_Becca_Hammond/enhanced](https://github.com/beccahammond/CS499-Capstone/tree/main/CS499_Enhancement_Two_Becca_Hammond/enhanced)
-- **Original code:** [CS499_Enhancement_Two_Becca_Hammond/original](https://github.com/beccahammond/CS499-Capstone/tree/main/CS499_Enhancement_Two_Becca_Hammond/original)
+- **Original code:** [original](https://github.com/beccahammond/CS499-Capstone/tree/main/original)
+- **Enhanced code:** [enhancement-2-algorithms-data-structures](https://github.com/beccahammond/CS499-Capstone/tree/main/enhancement-2-algorithms-data-structures)
+- **Narrative (Word):** [CS 499 Enhancement 2 Narrative](narratives/CS%20499%20Enhancement%202%20Narrative%20Becca%20Hammond.docx)
 - **Course outcomes:** 3 and 4
 
 ## The Artifact
@@ -33,12 +34,12 @@ Writing the scoring also turned up two problems in the original queries. The wat
 - **Outcome 3:** The ranking, paging and caching are built on algorithmic principles, with time and space complexity documented in the code, the README and this page. A benchmark compares the old and new approaches on the same data: choosing the top 10 from one million scores took 254 ms with a full sort and 15 ms with the heap. The design also manages trade-offs: the cache can be up to a minute stale, and keyset paging has to walk forward once to reach a page it hasn't seen.
 - **Outcome 4:** The work uses standard structures from the Python library (`heapq`, `Counter`, `OrderedDict`, `frozenset`) and 118 automated tests. The heap tests check results against a plain full sort on random data.
 
-## Feedback and Outcomes
-
-The instructor feedback on Milestone Three confirmed the ranking, caching and pagination approach and didn't request changes, so the code stayed as submitted. For the ePortfolio, I tightened the narrative for the web and added this summary of outcomes. This enhancement fully covers outcomes 3 and 4. Outcomes 1, 2 and 5 are covered by the other enhancements, the code review and the professional self-assessment.
-
 ## Reflection
 
 The biggest thing I learned is that the right data structure depends on what you need back. A full sort puts everything in order, but staff only need the best 10, and the heap answers that question with less work.
 
 The main challenges were rewriting the Version 1.0 tests around the new rules, fixing a paging bug where forcing `_id` into every projection turned a projection that only hid `_id` into one that only returned `_id`, and measuring fairly, since mongomock has no real indexes. The benchmark has a `--live` option that runs the same comparison against a real MongoDB server.
+
+## Feedback and Outcomes
+
+My instructor's feedback on this milestone confirmed the weighted ranking, min-heap selection, cache and keyset pagination, and it didn't request any changes, so the code stayed as submitted. This enhancement fully met outcomes 3 and 4. Outcomes 1, 2 and 5 were not the focus of this enhancement, and the other two enhancements, the code review and my professional self-assessment cover them. Because the feedback didn't include suggestions, I used the final review to polish the portfolio myself: I gave the code folders one consistent naming pattern, moved the original CS 340 code into its own folder, and replaced the database password left in the original notebook with REDACTED. The real password was also changed, so the old value no longer works.
