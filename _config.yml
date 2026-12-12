@@ -1,0 +1,9 @@
+title: Becca Hammond
+description: Computer Science ePortfolio · CS 499 Capstone · Southern New Hampshire University
+theme: jekyll-theme-cayman
+exclude:
+  - datasets
+  - enhancement-1-software-design
+  - enhancement-2-algorithms-data-structures
+  - enhancement-3-databases
+  - original
