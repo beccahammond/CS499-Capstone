@@ -1,9 +1,11 @@
 # Becca Hammond
-# CS499 Enhancement One - Software Design and Engineering
-# 11/15/2026
+# CS499 Final Project
+# 12/12/2026
 #
-# Runs the dashboard tests on every push and pull request. The tests use
-# mongomock, so no database or password is needed here.
+# Runs the test suite for the final version (Enhancement Three) on every
+# push and pull request. Most tests use mongomock. A throwaway MongoDB
+# container lets the integration tests check the index, validators and
+# user permissions against a real server.
 
 name: Tests
 
@@ -14,9 +16,19 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
+    services:
+      mongodb:
+        image: mongo:8.0
+        env:
+          MONGO_INITDB_ROOT_USERNAME: ci_root
+          MONGO_INITDB_ROOT_PASSWORD: ci_only_password
+        ports:
+          - 27017:27017
+    env:
+      MONGO_TEST_URI: mongodb://ci_root:ci_only_password@localhost:27017/?authSource=admin
     defaults:
       run:
-        working-directory: CS499_Enhancement_One_Becca_Hammond/enhanced
+        working-directory: enhancement-3-databases
     steps:
       - uses: actions/checkout@v6
 
