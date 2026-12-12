@@ -4,7 +4,9 @@
 
 - **Artifact:** Grazioso Salvare Animal Rescue Dashboard
 - **Original course:** CS 340, Client/Server Development (October 2025)
-- **Enhanced code:** [CS499_Enhancement_One_Becca_Hammond/enhanced](https://github.com/beccahammond/CS499-Capstone/tree/main/CS499_Enhancement_One_Becca_Hammond/enhanced)
+- **Original code:** [original](https://github.com/beccahammond/CS499-Capstone/tree/main/original)
+- **Enhanced code:** [enhancement-1-software-design](https://github.com/beccahammond/CS499-Capstone/tree/main/enhancement-1-software-design)
+- **Narrative (Word):** [Becca Hammond CS 499 Module 3-2 Narrative 1](narratives/Becca%20Hammond%20CS%20499%20Module%203-2%20Narrative%201.docx)
 - **Course outcomes:** 1, 2, 4 and 5
 
 ## The Artifact
@@ -35,3 +37,7 @@ The project covers every layer of the work I do as a full stack developer: a dat
 The biggest thing I learned is that code is easier to trust once each piece can be tested on its own. In the notebook, the only way to check a rescue filter was to run the whole dashboard and click through it. Once the criteria lived in their own module and the callbacks called plain functions, I could test each part without a database or a browser, and the suite runs in a few seconds.
 
 The main challenges were that the original code no longer runs on current Dash, since `run_server()` was removed and I had to rebuild the startup, and testing failures, which I handled with mock objects that raise the same errors PyMongo does.
+
+## Feedback and Outcomes
+
+My instructor's feedback on this milestone confirmed the modular structure, configuration management, error handling, startup checks and automated tests, and it didn't request any changes, so the code stayed as submitted. This enhancement fully met outcomes 2, 4 and 5 and partially met outcome 1, through the README, file headers and tests that let another developer work on the project. Outcome 3 was not a focus here, and Enhancement Two covers it. Because the feedback didn't include suggestions, I used the final review to polish the portfolio myself: I gave the code folders one consistent naming pattern, moved the original CS 340 code into its own folder, and replaced the database password left in the original notebook with REDACTED. The real password was also changed, so the old value no longer works.

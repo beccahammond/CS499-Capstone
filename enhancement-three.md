@@ -4,7 +4,9 @@
 
 - **Artifact:** Grazioso Salvare Animal Rescue Dashboard, Version 3.0
 - **Original course:** CS 340, Client/Server Development (October 2025)
-- **Enhanced code:** [CS499 Becca Hammond Enhancement Three](https://github.com/beccahammond/CS499-Capstone/tree/main/CS499%20Becca%20Hammond%20Enhancement%20Three)
+- **Original code:** [original](https://github.com/beccahammond/CS499-Capstone/tree/main/original)
+- **Enhanced code:** [enhancement-3-databases](https://github.com/beccahammond/CS499-Capstone/tree/main/enhancement-3-databases)
+- **Narrative (Word):** [CS 499 Module 5-2 Narrative 3 Becca Hammond](narratives/CS%20499%20Module%205-2%20Narrative%203%20Becca%20Hammond.docx)
 - **Course outcomes:** 3, 4 and 5
 
 ## The Artifact
@@ -43,3 +45,7 @@ MongoDB's `explain("executionStats")` output on the real data:
 The biggest thing I learned is how to prove a database change works instead of assuming it does. Reading `explain()` output showed exactly how many keys and documents MongoDB touched and which plan it chose. Validating the existing data taught me something similar: I didn't know the dataset had a negative age until the schema found it.
 
 The main challenges were testing features mongomock doesn't support, which I solved with integration tests against a real server, reading MongoDB 8's explain format for aggregations, and choosing the moderate validation level so the bad record can still be fixed with an update.
+
+## Feedback and Outcomes
+
+My instructor's feedback on this milestone confirmed the compound index, aggregation pipelines, schema validation, database-driven rescue profiles and role-based access control, and it didn't request any changes, so the code stayed as submitted. This enhancement fully met outcomes 3, 4 and 5. Outcomes 1 and 2 were not the focus of this enhancement, and Enhancement One, the code review and my professional self-assessment cover them. Because the feedback didn't include suggestions, I used the final review to polish the portfolio myself: I gave the code folders one consistent naming pattern, moved the original CS 340 code into its own folder, and replaced the database password left in the original notebook with REDACTED. The real password was also changed, so the old value no longer works.
